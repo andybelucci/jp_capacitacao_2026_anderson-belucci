@@ -12,10 +12,10 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/carrinhos")
 public class CarrinhoController {
 
-    private final CarrinhoService carrinhoService;
+    private final CarrinhoService carrinhoService; 
 
     public CarrinhoController(CarrinhoService carrinhoService) {
-        this.carrinhoService = carrinhoService;
+        this.carrinhoService = carrinhoService; 
     }
 
     @PostMapping

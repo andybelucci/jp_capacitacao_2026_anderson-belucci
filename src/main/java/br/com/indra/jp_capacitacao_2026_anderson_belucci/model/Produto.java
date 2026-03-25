@@ -35,11 +35,11 @@ public class Produto {
     private BigDecimal preco;
 
     @NotBlank
-    @Column(name = "codigo_barras")
+    @Column(name = "codigo_barras", nullable = false)
     private String codigoBarras;
 
     @ManyToOne
     @JoinColumn(name = "categoria_id",  nullable = false)
     private Categoria categoria;
-
+    
 }
